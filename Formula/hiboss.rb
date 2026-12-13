@@ -1,17 +1,16 @@
 class Hiboss < Formula
   desc "MCP server that lets AI coding agents phone you over SIP"
   homepage "https://github.com/CplusHua/HiBoss-Releases"
-  url "https://github.com/CplusHua/HiBoss-Releases/releases/download/v0.1.0/hiboss-macos-universal.zip"
-  version "0.1.0"
-  sha256 "05b6a03bc2d28f0b38460a9250ad2e30152aa188c26b3a1b56977d0a8dec2feb"
+  url "https://github.com/CplusHua/HiBoss-Releases/releases/download/v0.1.1/hiboss-program-macos-universal.zip"
+  version "0.1.1"
+  sha256 "62d3383cbf4c223048e57cd6641a62c6658e3926c1b7fb7c06b1d05284c27cbe"
 
   depends_on :macos
   depends_on "cplushua/hiboss/hiboss-voice"
 
   def install
+    # hiboss finds its speech files through the hiboss-voice opt link.
     libexec.install Dir["*"]
-    # hiboss looks for voice/ beside itself; the opt path survives voice upgrades.
-    libexec.install_symlink Formula["cplushua/hiboss/hiboss-voice"].opt_libexec/"voice"
     bin.install_symlink libexec/"hiboss"
   end
 
