@@ -1,9 +1,9 @@
 class Hiboss < Formula
   desc "MCP server that lets AI coding agents phone you over SIP"
   homepage "https://github.com/CplusHua/HiBoss-Releases"
-  url "https://github.com/CplusHua/HiBoss-Releases/releases/download/v0.1.2/hiboss-program-macos-universal.zip"
-  version "0.1.2"
-  sha256 "e34eb91caab124488459eba4f1ed9675ccfb98138d8ebcf7efdb429273a870ea"
+  url "https://github.com/CplusHua/HiBoss-Releases/releases/download/v0.1.3/hiboss-program-macos-universal.zip"
+  version "0.1.3"
+  sha256 "86766ec15ae13bca175e3ac154f0b756bf0e97564650db7c9cf67301fe2c5af7"
 
   depends_on :macos
   depends_on "cplushua/hiboss/hiboss-voice"
